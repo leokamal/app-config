@@ -2,5 +2,9 @@
   "features": {
     "ai": false,
     "share_link": false
-  }
+  },
+  "minimum_version": "1.0.0",
+  "last_version": "1.0.0",
+  "force_update": false,
+  "url_update": "https://play.google.com/store/apps/details?id=com.dev.kamalelmagouri.ebook_ai_pro"
 }
