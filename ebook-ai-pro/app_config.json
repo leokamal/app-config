@@ -3,7 +3,7 @@
     "ai": false,
     "share_link": false
   },
-  "ads_enabled": false,
+  "ads_enabled": true,
   "minimum_version": "1.0.0",
   "last_version": "1.0.0",
   "force_update": false,
